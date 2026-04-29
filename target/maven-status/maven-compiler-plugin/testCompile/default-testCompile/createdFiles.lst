@@ -1,0 +1,4 @@
+platform_ocean/ServiceTests/MessagingTests.class
+platform_ocean/ServiceTests/PluginTests.class
+platform_ocean/RepositoryTests/MessagingTests.class
+platform_ocean/ServerTests.class
